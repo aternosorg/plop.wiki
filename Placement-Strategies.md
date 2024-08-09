@@ -89,6 +89,7 @@ Option | Type | Description | Default | Example
 Places blocks grouped by block type.
 
 ![plop_same-material](https://github.com/user-attachments/assets/415796d1-b239-4836-8afb-891f28f20353)
+
 _Available options:_
 
 Option | Type | Description | Default | Example
