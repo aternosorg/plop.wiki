@@ -21,7 +21,7 @@ _There are no further options._
 
 Place blocks randomly.
 
-Available options:
+_Available options:_
 
 Option | Type | Description | Default | Example
 ---|---|---|---|---
@@ -39,3 +39,50 @@ Available options:
 Option | Type | Description | Default | Example
 ---|---|---|---|---
 `perTick` | `int` | Number of blocks that should be placed at the same time each tick | `1` | `'random-y[perTick=5]'`
+
+---
+
+### `xzy`
+[`AxisPlacementStrategy.php`](../blob/master/src/Placement/AxisPlacementStrategy.php)
+
+Place blocks on the X axis first, then on the Z axis, and finally on the Y axis.
+
+_Available options:_
+
+Option | Type | Description | Default | Example
+---|---|---|---|---
+`perTick` | `int` | Number of blocks that should be placed at the same time each tick | `1` | `'xzy[perTick=5]'`
+
+---
+
+### `propagation`
+[`PropagationPlacementStrategy.php`](../blob/master/src/Placement/PropagationPlacementStrategy.php)
+
+Place blocks starting from one point, propagating in all directions.
+
+_Available options:_
+
+Option | Type | Description | Default | Example
+---|---|---|---|---
+`perTick` | `int` | Number of blocks that should be placed at the same time each tick | `1` | `'propagation[perTick=5]'`
+`x` | `int` | Relative X coordinate for the starting position | `0` | `'propagation[x=7,y=8,z=9]'`
+`y` | `int` | Relative Y coordinate for the starting position | `0` | `'propagation[x=7,y=8,z=9]'`
+`z` | `int` | Relative Z coordinate for the starting position | `0` | `'propagation[x=7,y=8,z=9]'`
+`threshold` | `float` | Distance threshold for finding neighbouring blocks | `0.5` | `'propagation[threshold=2.7]'`
+
+---
+
+### `same-material`
+[`SameMaterialPlacementStrategy.php`](../blob/master/src/Placement/SameMaterialPlacementStrategy.php)
+
+Places blocks grouped by block type.
+
+_Available options:_
+
+Option | Type | Description | Default | Example
+---|---|---|---|---
+`perTick` | `int` | Number of blocks that should be placed at the same time each tick | `1` | `'xzy[perTick=5]'`
+
+
+
+
