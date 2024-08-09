@@ -12,6 +12,9 @@ This page lists all placement strategy presets currently available in plop, you 
 
 The default and simplest placement strategy `full` just places all blocks at the same time.
 
+![plop_full](https://github.com/user-attachments/assets/cf5243aa-ed9b-433d-bb73-45d36675c163)
+
+
 _There are no further options._
 
 ---
@@ -20,6 +23,8 @@ _There are no further options._
 [`RandomPlacementStrategy.php`](../blob/master/src/Placement/RandomPlacementStrategy.php)
 
 Place blocks randomly.
+
+![plop_random](https://github.com/user-attachments/assets/06c30c27-4c04-488a-925a-b425b37efa80)
 
 _Available options:_
 
@@ -34,6 +39,8 @@ Option | Type | Description | Default | Example
 
 Place blocks randomly in each Y layer, from the lowest Y layer to the highest Y layer.
 
+![plop_random-y](https://github.com/user-attachments/assets/91d1eee5-df52-4f1a-ae53-5785093d8152)
+
 Available options:
 
 Option | Type | Description | Default | Example
@@ -47,6 +54,8 @@ Option | Type | Description | Default | Example
 
 Place blocks on the X axis first, then on the Z axis, and finally on the Y axis.
 
+![plop_xzy](https://github.com/user-attachments/assets/fae29042-c95c-46d0-8f51-3c968719229d)
+
 _Available options:_
 
 Option | Type | Description | Default | Example
@@ -59,6 +68,8 @@ Option | Type | Description | Default | Example
 [`PropagationPlacementStrategy.php`](../blob/master/src/Placement/PropagationPlacementStrategy.php)
 
 Place blocks starting from one point, propagating in all directions.
+
+![plop_propagation](https://github.com/user-attachments/assets/656056e1-6e18-4d9e-8470-24a72bf3b415)
 
 _Available options:_
 
@@ -77,6 +88,7 @@ Option | Type | Description | Default | Example
 
 Places blocks grouped by block type.
 
+![plop_same-material](https://github.com/user-attachments/assets/415796d1-b239-4836-8afb-891f28f20353)
 _Available options:_
 
 Option | Type | Description | Default | Example
