@@ -20,7 +20,7 @@ _There are no further options._
 
 The block spawns in the center of its target location while being tiny and grows to full size.
 
-![plop_propagation](https://github.com/user-attachments/assets/501ada1c-ef67-437a-babf-1c00d60bf6ca)
+![plop_plop](https://github.com/user-attachments/assets/7c2be249-5c97-4e14-9590-d01be463e425)
 
 _Available options:_
 
