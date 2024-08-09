@@ -11,6 +11,8 @@ This page lists all animation presets currently available in plop, you can also 
 
 No animation, block just appears.
 
+![plop_none](https://github.com/user-attachments/assets/ab0a0d20-4561-4c5b-9967-84be886eb859)
+
 _There are no further options._
 
 ---
