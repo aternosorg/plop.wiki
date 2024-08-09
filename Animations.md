@@ -20,6 +20,8 @@ _There are no further options._
 
 The block spawns in the center of its target location while being tiny and grows to full size.
 
+![plop_propagation](https://github.com/user-attachments/assets/501ada1c-ef67-437a-babf-1c00d60bf6ca)
+
 _Available options:_
 
 Option | Type | Description | Default | Example
@@ -32,6 +34,8 @@ Option | Type | Description | Default | Example
 [`GrowAnimation.php`](../blob/master/src/Animation/GrowAnimation.php)
 
 The block grows flat from the bottom to the full size.
+
+![plop_grow](https://github.com/user-attachments/assets/9830369d-2cf7-4e5b-ad39-4b8814fe6773)
 
 _Available options:_
 
@@ -46,6 +50,8 @@ Option | Type | Description | Default | Example
 
 The block drops from above into place while growing in size.
 
+![plop_drop](https://github.com/user-attachments/assets/76eff713-d75b-4e71-acd6-2a8258e4629e)
+
 _Available options:_
 
 Option | Type | Description | Default | Example
@@ -59,6 +65,8 @@ Option | Type | Description | Default | Example
 [`FloatAnimation.php`](../blob/master/src/Animation/FloatAnimation.php)
 
 The block floats into position from a specified starting position.
+
+![plop_float](https://github.com/user-attachments/assets/7d03a72d-5b51-484f-9499-c2ddcd2cf610)
 
 _Available options:_
 
